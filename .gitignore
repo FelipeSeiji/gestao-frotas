@@ -1,0 +1,10 @@
+# Local editor settings
+.vscode/
+
+# Generated modernization extension files
+**/.github/modernize/
+
+# Local credentials
+.env
+.env.*
+!.env.example
